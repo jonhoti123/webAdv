@@ -3,40 +3,341 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Personal Project</title>
+    <title>Bella Italia Restaurant</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
-   <header>
-    <h1>Bella Italy</h1>
+
+<!-- HEADER -->
+<header>
+    <h1>🍕 Bella Italia</h1>
+    <p>Authentic Italian Taste</p>
+
     <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#menu">Menu</a>
-        </nav>
-   </header>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#food">Food</a>
+        <a href="#sides">Side Dishes</a>
+        <a href="#drinks">Drinks</a>
+        <a href="#desserts">Desserts</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-   <section id="home">
-        <h2>Welcome to Bella Italia!</h2>
-        <p>Delicious food, made with love.</p>
-        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600" alt="Pizza">
-    </section>
+<!-- HOME -->
+<section id="home">
+    <h2>Welcome to Bella Italia!</h2>
+    <p>Delicious food, fresh ingredients and unforgettable taste!</p>
 
-     <section id="about">
-        <h2>About Us</h2>
-        <p>We serve fresh and delicious Italian food
-        made with the best ingredients.</p>
-    </section>
+    <img
+        src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=900"
+        alt="Italian Pizza"
+        class="hero-img">
+</section>
 
-    <section id="menu">
-        <h2>Our Menu</h2>
-        <div class="food">
-            <h3>Pizza - $12</h3>
-            <h3>Pasta - $10</h3>
-            <h3>Burger - $8</h3>
-            <h3>Salad - $6</h3>
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Bella Italia is a beautiful Italian restaurant.
+        We serve fresh pizza, pasta, burgers, drinks,
+        side dishes and delicious desserts.
+        Our mission is to make every customer happy!
+    </p>
+</section>
+
+<!-- FOOD MENU -->
+<section id="food">
+    <h2>🍝 Our Food Menu</h2>
+    <p>Fresh and delicious meals every day!</p>
+
+    <div class="food">
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=400" alt="Margherita Pizza">
+            <h3>Margherita Pizza</h3>
+            <p>Fresh mozzarella, tomato and basil.</p>
+            <h4>$12.00</h4>
         </div>
-    </section>
-  
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=400" alt="Pepperoni Pizza">
+            <h3>Pepperoni Pizza</h3>
+            <p>Pizza with cheese and pepperoni.</p>
+            <h4>$15.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=400" alt="Pasta">
+            <h3>Italian Pasta</h3>
+            <p>Italian pasta with creamy sauce.</p>
+            <h4>$10.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400" alt="Spaghetti">
+            <h3>Spaghetti</h3>
+            <p>Spaghetti with tomato sauce.</p>
+            <h4>$11.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400" alt="Burger">
+            <h3>Cheese Burger</h3>
+            <p>Beef burger with cheese and vegetables.</p>
+            <h4>$8.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400" alt="Fresh Salad">
+            <h3>Fresh Salad</h3>
+            <p>Fresh vegetables and healthy ingredients.</p>
+            <h4>$6.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400" alt="Grilled Meat">
+            <h3>Grilled Meat</h3>
+            <p>Delicious grilled meat with herbs.</p>
+            <h4>$14.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400" alt="Soup">
+            <h3>Vegetable Soup</h3>
+            <p>Fresh homemade vegetable soup.</p>
+            <h4>$7.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400" alt="Special Pizza">
+            <h3>Special Pizza</h3>
+            <p>Special pizza with fresh toppings.</p>
+            <h4>$16.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400" alt="Vegetable Dish">
+            <h3>Vegetable Dish</h3>
+            <p>Fresh and healthy vegetables.</p>
+            <h4>$9.00</h4>
+        </div>
+
+    </div>
+</section>
+
+<!-- SIDE DISHES -->
+<section id="sides">
+    <h2>🍟 Our Side Dishes</h2>
+    <p>Perfect additions to your favorite meal!</p>
+
+    <div class="food">
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=400" alt="French Fries">
+            <h3>French Fries</h3>
+            <p>Crispy golden potato fries.</p>
+            <h4>$4.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1527477396000-e27163b481c2?w=400" alt="Chicken Wings">
+            <h3>Chicken Wings</h3>
+            <p>Crispy chicken wings with sauce.</p>
+            <h4>$8.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1639024471283-03518883512d?w=400" alt="Onion Rings">
+            <h3>Onion Rings</h3>
+            <p>Golden and crispy onion rings.</p>
+            <h4>$5.00</h4>
+        </div>
+
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=400" alt="Potato Wedges">
+            <h3>Potato Wedges</h3>
+            <p>Seasoned crispy potato wedges.</p>
+            <h4>$5.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1531749668029-2db88e4276c7?w=400" alt="Mozzarella Sticks">
+            <h3>Mozzarella Sticks</h3>
+            <p>Crispy cheese sticks.</p>
+            <h4>$6.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400" alt="Bruschetta">
+            <h3>Italian Bruschetta</h3>
+            <p>Bread with tomatoes and basil.</p>
+            <h4>$5.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400" alt="Greek Salad">
+            <h3>Greek Salad</h3>
+            <p>Fresh vegetables and feta cheese.</p>
+            <h4>$6.00</h4>
+        </div>
+
+    </div>
+</section>
+
+<!-- DRINKS -->
+<section id="drinks">
+    <h2>🥤 Our Drinks</h2>
+    <p>Fresh and refreshing drinks!</p>
+
+    <div class="food">
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=400" alt="Orange Juice">
+            <h3>Orange Juice</h3>
+            <p>Freshly squeezed orange juice.</p>
+            <h4>$4.00</h4>
+        </div>
+
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=400" alt="Coffee">
+            <h3>Italian Coffee</h3>
+            <p>Traditional Italian coffee.</p>
+            <h4>$3.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=400" alt="Milkshake">
+            <h3>Chocolate Milkshake</h3>
+            <p>Cold chocolate milkshake.</p>
+            <h4>$5.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400" alt="Lemonade">
+            <h3>Lemonade</h3>
+            <p>Fresh lemon and mint drink.</p>
+            <h4>$3.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1534353473418-4cfa6c56fd38?w=400" alt="Strawberry Juice">
+            <h3>Strawberry Juice</h3>
+            <p>Sweet strawberry drink.</p>
+            <h4>$4.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400" alt="Iced Coffee">
+            <h3>Iced Coffee</h3>
+            <p>Refreshing cold coffee.</p>
+            <h4>$4.00</h4>
+        </div>
+
+
+    </div>
+</section>
+
+<!-- DESSERTS -->
+<section id="desserts">
+    <h2>🍰 Our Delicious Desserts</h2>
+    <p>Sweet moments made with love!</p>
+
+    <div class="food">
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=400" alt="Tiramisu">
+            <h3>Italian Tiramisu</h3>
+            <p>Classic Italian coffee dessert.</p>
+            <h4>$6.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400" alt="Chocolate Cake">
+            <h3>Chocolate Cake</h3>
+            <p>Soft chocolate cake with cream.</p>
+            <h4>$5.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400" alt="Ice Cream">
+            <h3>Ice Cream</h3>
+            <p>Delicious creamy ice cream.</p>
+            <h4>$4.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400" alt="Donuts">
+            <h3>Chocolate Donuts</h3>
+            <p>Fresh donuts with chocolate.</p>
+            <h4>$3.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=400" alt="Cupcakes">
+            <h3>Vanilla Cupcakes</h3>
+            <p>Vanilla cupcakes with sweet cream.</p>
+            <h4>$4.00</h4>
+        </div>
+
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=400" alt="Brownies">
+            <h3>Chocolate Brownies</h3>
+            <p>Rich and soft chocolate brownies.</p>
+            <h4>$4.50</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=400" alt="Cheesecake">
+            <h3>Strawberry Cheesecake</h3>
+            <p>Creamy cheesecake with strawberries.</p>
+            <h4>$6.50</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1569864358642-9d1684040f43?w=400" alt="Macarons">
+            <h3>French Macarons</h3>
+            <p>Colorful French sweet macarons.</p>
+            <h4>$5.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1481391319762-47dff72954d9?w=400" alt="Chocolate Sweets">
+            <h3>Chocolate Sweets</h3>
+            <p>Delicious chocolate treats.</p>
+            <h4>$7.00</h4>
+        </div>
+
+        <div class="item">
+            <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=400" alt="Strawberry Cake">
+            <h3>Strawberry Cake</h3>
+            <p>Fresh strawberries and cream.</p>
+            <h4>$5.50</h4>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>📞 Contact Us</h2>
+    <p>Email: bellaitalia@gmail.com</p>
+    <p>Phone: +383 44 123 456</p>
+    <p>Address: Prishtina, Kosovo</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2>🍕 Bella Italia</h2>
+    <p>Authentic Italian Taste</p>
+    <p>© 2026 Bella Italia Restaurant. All Rights Reserved.</p>
+    <p>Made with ❤️</p>
+</footer>
+
 </body>
+</html>
 </html>

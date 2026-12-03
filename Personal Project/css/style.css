@@ -1,23 +1,14 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
+    margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #fff8ee;
+    background-color: #fff8f0;
     text-align: center;
 }
 
 header {
-    background-color: #315b3b;
+    background-color: #9b2226;
     color: white;
     padding: 20px;
-}
-
-nav {
-    margin-top: 15px;
 }
 
 nav a {
@@ -26,39 +17,89 @@ nav a {
     margin: 15px;
 }
 
-nav a:hover {
-    color: orange;
-}
-
 section {
-    padding: 40px;
+    padding: 40px 20px;
 }
 
-h2 {
-    color: #315b3b;
-    margin-bottom: 20px;
-}
-
-img {
-    width: 300px;
-    border-radius: 15px;
-    margin-top: 20px;
+section h2 {
+    color: #9b2226;
 }
 
 .food {
-    background-color: #f5e5d0;
-    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.food div {
+    background: white;
+    width: 220px;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #ccc;
+}
+
+.food img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
     border-radius: 10px;
-    width: 250px;
-    margin: auto;
 }
 
 .food h3 {
-    padding: 10px;
+    color: #333;
+}
+
+#sides {
+    background-color: #fff8f0;
+    padding: 50px 20px;
+}
+
+#sides h2 {
+    color: #9b2226;
+    font-size: 32px;
+}
+
+#sides > p {
+    color: #666;
+    font-size: 17px;
+}
+
+#sides .food {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+#sides .food div {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #ccc;
+    transition: 0.3s;
+}
+
+#sides .food div:hover {
+    transform: translateY(-8px);
+}
+
+#sides .food img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+#sides .price {
+    color: #c0392b;
+    font-size: 22px;
 }
 
 footer {
-    background-color: #315b3b;
+    background-color: #9b2226;
     color: white;
-    padding: 20px;
+    padding: 15px;
 }
