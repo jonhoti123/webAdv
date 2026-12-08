@@ -10,11 +10,11 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #fff8f0;
+    background-color:#f5e1cf;
     color: #333;
 }
 
-/* HEADER */
+
 
 header {
     background-color: #9b2226;
@@ -47,10 +47,10 @@ nav a {
 }
 
 nav a:hover {
-    color: #ffd166;
+    color: #ffcf66;
 }
 
-/* SECTIONS */
+
 
 section {
     padding: 50px 20px;
@@ -69,7 +69,7 @@ section > p {
     line-height: 1.7;
 }
 
-/* HOME */
+
 
 #home {
     background-color: #f5e1cf;
@@ -84,7 +84,7 @@ section > p {
     margin-top: 20px;
 }
 
-/* ABOUT */
+
 
 #about {
     background: white;
@@ -96,7 +96,7 @@ section > p {
     line-height: 1.8;
 }
 
-/* PRODUCT CARDS */
+
 
 .food {
     display: flex;
@@ -146,25 +146,25 @@ section > p {
     margin-top: 12px;
 }
 
-/* SIDE DISHES */
+
 
 #sides {
     background-color: #fff1df;
 }
 
-/* DRINKS */
+
 
 #drinks {
     background-color: white;
 }
 
-/* DESSERTS */
+
 
 #desserts {
     background-color: #fff0f0;
 }
 
-/* CONTACT */
+
 
 #contact {
     background-color: #f5e1cf;
@@ -174,7 +174,7 @@ section > p {
     margin: 12px;
 }
 
-/* FOOTER */
+
 
 footer {
     background-color: #9b2226;
@@ -188,7 +188,7 @@ footer h2 {
     margin-bottom: 10px;
 }
 
-/* MOBILE RESPONSIVE */
+
 
 @media (max-width: 600px) {
 
@@ -224,4 +224,59 @@ footer h2 {
     .hero-img {
         height: 230px;
     }
+}
+
+.restaurant-photo {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: #fff8f0;
+}
+
+.restaurant-photo h2 {
+    color: #9b2226;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.restaurant-photo img {
+    width: 90%;
+    max-width: 900px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+.restaurant-photo img:hover {
+    transform: scale(1.02);
+}
+
+.restaurant-photo p {
+    margin-top: 20px;
+    color: #666;
+    font-size: 17px;
+}
+
+@media (max-width: 600px) {
+    .restaurant-photo img {
+        height: 250px;
+    }
+
+    .restaurant-photo h2 {
+        font-size: 26px;
+    }
+}
+
+.btn{
+    display: inline-block;
+    background-color: #702323;
+    color: white;
+    padding: 14px 30px;
+    margin: 8px;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: bold;
+    border-radius: 35px;
+    transition: 0.3s;
 }
