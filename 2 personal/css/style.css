@@ -10,12 +10,18 @@ html {
 
 body {
     font-family: Arial, sans-serif;
-    background-color:#f5e1cf;
+    background-color: #f5e1cf;
     color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
+main {
+    flex: 1;
+}
 
-
+/* Header & Navigation */
 header {
     background-color: #9b2226;
     color: white;
@@ -43,15 +49,18 @@ nav a {
     color: white;
     text-decoration: none;
     font-weight: bold;
-    padding: 8px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    transition: color 0.2s ease, background-color 0.2s ease;
 }
 
-nav a:hover {
+nav a:hover,
+nav a.active {
     color: #ffcf66;
+    background-color: rgba(0, 0, 0, 0.18);
 }
 
-
-
+/* Shared Section Styles */
 section {
     padding: 50px 20px;
     text-align: center;
@@ -64,14 +73,17 @@ section h2 {
 }
 
 section > p {
-    color: #666;
+    color: #555;
     margin-bottom: 25px;
     line-height: 1.7;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-
-
-#home {
+/* Hero & About */
+#home,
+.hero {
     background-color: #f5e1cf;
 }
 
@@ -84,20 +96,17 @@ section > p {
     margin-top: 20px;
 }
 
-
-
 #about {
-    background: white;
+    background-color: white;
 }
 
 #about p {
     max-width: 750px;
-    margin: auto;
+    margin: 0 auto 20px;
     line-height: 1.8;
 }
 
-
-
+/* Menu Cards */
 .food {
     display: flex;
     flex-wrap: wrap;
@@ -112,13 +121,13 @@ section > p {
     background-color: white;
     padding: 15px;
     border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
-    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .item:hover {
     transform: translateY(-8px);
-    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
 }
 
 .item img {
@@ -134,7 +143,7 @@ section > p {
 }
 
 .item p {
-    color: #777;
+    color: #666;
     font-size: 14px;
     line-height: 1.5;
     min-height: 42px;
@@ -146,86 +155,20 @@ section > p {
     margin-top: 12px;
 }
 
-
-
+/* Category Backgrounds */
 #sides {
     background-color: #fff1df;
 }
-
-
 
 #drinks {
     background-color: white;
 }
 
-
-
 #desserts {
     background-color: #fff0f0;
 }
 
-
-
-#contact {
-    background-color: #f5e1cf;
-}
-
-#contact p {
-    margin: 12px;
-}
-
-
-
-footer {
-    background-color: #9b2226;
-    color: white;
-    text-align: center;
-    padding: 25px;
-    line-height: 1.8;
-}
-
-footer h2 {
-    margin-bottom: 10px;
-}
-
-
-
-@media (max-width: 600px) {
-
-    header h1 {
-        font-size: 30px;
-    }
-
-    nav {
-        gap: 8px;
-    }
-
-    nav a {
-        font-size: 14px;
-    }
-
-    section {
-        padding: 35px 12px;
-    }
-
-    section h2 {
-        font-size: 26px;
-    }
-
-    .food {
-        gap: 18px;
-    }
-
-    .item {
-        width: 100%;
-        max-width: 320px;
-    }
-
-    .hero-img {
-        height: 230px;
-    }
-}
-
+/* Restaurant Showcase */
 .restaurant-photo {
     padding: 50px 20px;
     text-align: center;
@@ -244,8 +187,8 @@ footer h2 {
     height: 450px;
     object-fit: cover;
     border-radius: 18px;
-    box-shadow: 0 5px 18px rgba(0,0,0,0.2);
-    transition: 0.3s;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
 }
 
 .restaurant-photo img:hover {
@@ -254,29 +197,92 @@ footer h2 {
 
 .restaurant-photo p {
     margin-top: 20px;
-    color: #666;
+    color: #555;
     font-size: 17px;
 }
 
-@media (max-width: 600px) {
-    .restaurant-photo img {
-        height: 250px;
-    }
-
-    .restaurant-photo h2 {
-        font-size: 26px;
-    }
+/* Contact & Footer */
+#contact {
+    background-color: #f5e1cf;
 }
 
-.btn{
+#contact p {
+    margin: 12px auto;
+}
+
+footer {
+    background-color: #9b2226;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* Buttons */
+.btn {
     display: inline-block;
     background-color: #702323;
     color: white;
     padding: 14px 30px;
-    margin: 8px;
+    margin-top: 16px;
     text-decoration: none;
     font-size: 17px;
     font-weight: bold;
     border-radius: 35px;
-    transition: 0.3s;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #541818;
+    transform: translateY(-2px);
+}
+
+/* Mobile Styles */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        gap: 8px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 6px 10px;
+    }
+
+    section,
+    .restaurant-photo {
+        padding: 35px 12px;
+        animation: forwards;
+    }
+
+    section h2,
+    .restaurant-photo h2 {
+        font-size: 26px;
+    }
+
+    .food {
+        gap: 18px;
+    }
+
+    .item {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .hero-img {
+        height: 230px;
+    }
+
+    .restaurant-photo img {
+        height: 250px;
+    }
 }
